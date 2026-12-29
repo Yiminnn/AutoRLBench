@@ -199,6 +199,8 @@ python3 -m autorlbench harbor-evaluate tasks/reward --evaluation-level issue \
 
 ## 贡献
 
+**新任务请私下提交。** 通过[贡献指南中的 Google 表单](CONTRIBUTING.md#submit-through-google-form)上传验证通过的 ZIP 包。请勿在公开 PR 中发布任务或答案。
+
 有问题的 run 和健康的对照 run 都欢迎。带上 issue 所需材料即可，已有修复版本时再补上 solution 运行；打包由 agent 在本仓库的 clone 中、用 [package-task](skills/package-task/SKILL.md) skill 完成。所有任务都跑在 [ENVIRONMENTS.md](ENVIRONMENTS.md) 中 8 个固定的共享镜像之一上：请在这 8 个环境之一里跑你的 buggy run，并提交那次运行的产物；没有 custom image 例外。最终贡献门槛是 [validate-task](skills/validate-task/SKILL.md) 审查，包括启动性 rerun 的日志。贡献**两个有效任务**即可成为 benchmark 论文的共同作者。详见 [CONTRIBUTING.md](CONTRIBUTING.md) 与[贡献指南](https://thinking-space.github.io/AutoRLBench/contribute.html)。
 
 ## 许可

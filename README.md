@@ -226,6 +226,8 @@ Run `python3 -m autorlbench --help` for every option. The issue verifier calls a
 
 ## Contributing
 
+**Keep new benchmark tasks private.** Upload the validated ZIP through the [Google Form linked in the contribution guide](CONTRIBUTING.md#submit-through-google-form). A public pull request would expose the task and its answers.
+
 We welcome both problematic runs and healthy reference runs. Bring the issue materials, or add the repaired run when it exists; an agent does the packaging — inside a clone of this repository, using the [package-task](skills/package-task/SKILL.md) skill. Every task runs in one of the eight fixed shared images in [ENVIRONMENTS.md](ENVIRONMENTS.md): run your buggy run in one of them and ship that run's artifacts. There is no custom-image exception. The final contribution gate is the [validate-task](skills/validate-task/SKILL.md) review, including the startup rerun logs. Contribute **two valid tasks** and you become a co-author on the benchmark paper. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [contribution guide](https://thinking-space.github.io/AutoRLBench/contribute.html).
 
 ## License
